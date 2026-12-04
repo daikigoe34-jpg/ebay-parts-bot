@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "app_version": "0.4.1",
-  "checked_at": "2026-12-03T21:00:08.712288Z",
+  "checked_at": "2026-12-04T10:39:56.419695Z",
   "ready": false,
   "status": "missing_secrets",
   "mode": "production_browse_only",
